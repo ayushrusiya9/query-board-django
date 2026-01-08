@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Landing Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">QueryBoard</a>
+
+        <div class="ms-auto">
+            <a href="{% url 'login' %}" class="btn btn-outline-light btn-sm">
+                Login
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="py-5 bg-light text-center">
+    <div class="container">
+        <h1 class="fw-bold">Welcome to Query Board</h1>
+        <p class="text-muted mt-2">
+            Submit your queries and get solutions after admin approval.
+        </p>
+
+        <a href="{% url 'login' %}" class="btn btn-primary mt-3">
+            Get Started
+        </a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5>Submit Query</h5>
+                        <p class="text-muted">
+                            Users can submit their queries easily.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5>Admin Review</h5>
+                        <p class="text-muted">
+                            Admin reviews and approves queries.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5>Get Solution</h5>
+                        <p class="text-muted">
+                            Solutions are visible after approval.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
